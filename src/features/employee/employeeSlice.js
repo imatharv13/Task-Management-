@@ -11,7 +11,7 @@ const employeeSlice = createSlice({
   reducers: {
     addEmployee: (state, action) => {
       state.push(action.payload);
-      localStorage.setItem("employees", JSON.stringify(state));
+      localStorage.setItem("employees", JSON.stringify(state)); // update value stored in ls 
     },
   },
 });

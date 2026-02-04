@@ -1,7 +1,7 @@
 import { createSlice } from "@reduxjs/toolkit";
 import tasksData from "../../data/tasks.json";
 
-const storedTasks = JSON.parse(localStorage.getItem("tasks"));
+const storedTasks = JSON.parse(localStorage.getItem("tasks")); // previous data 
 
 const initialState = storedTasks || tasksData;
 
@@ -11,11 +11,7 @@ const taskSlice = createSlice({
   reducers: {
     addTask: (state, action) => {
       state.push(action.payload);
-      localStorage.setItem("tasks", JSON.stringify(state));
-    },
-    addTask: (state, action) => {
-      state.push(action.payload);
-      localStorage.setItem("tasks", JSON.stringify(state));
+      localStorage.setItem("tasks", JSON.stringify(state)); // savE updated value
     },
   deleteTask: (state, action) => {
     const updatedTasks = state.filter(

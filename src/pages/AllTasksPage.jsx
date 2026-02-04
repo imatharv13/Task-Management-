@@ -7,7 +7,7 @@ const AllTasksPage = () => {
   const dispatch = useDispatch();
 
   const getEmployeeName = (id) =>
-    employees.find(e => e.id === id)?.name || "Unknown";
+    employees.find(e => e.id === id)?.name;
 
   return (
     <div className="card p-3 shadow-sm">
@@ -24,7 +24,7 @@ const AllTasksPage = () => {
                 ? "btn-success"
                 : "btn-primary"
             }`}
-            disabled={task.status === "Completed"} // DISABLE 
+            disabled={task.status === "Completed"} 
             onClick={() =>
               dispatch(
                 updateTaskStatus({

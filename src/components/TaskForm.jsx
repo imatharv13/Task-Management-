@@ -20,7 +20,7 @@ const TaskForm = () => {
 
     dispatch(
       addTask({
-        id: Date.now(),
+        id: Date.now(), // genrate a unique timestamp
         title,
         employeeId: Number(employeeId),
         status: "Todo",

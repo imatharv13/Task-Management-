@@ -5,7 +5,7 @@ const TaskAssignPage = () => {
   const tasks = useSelector(state => state.tasks);
   const employees = useSelector(state => state.employees);
 
-  const recentTasks = tasks.slice(0, 4);
+  const recentTasks = tasks.slice(0,10);
 
   const getEmployeeName = (id) =>
     employees.find(e => e.id === id)?.name || "Unknown";
