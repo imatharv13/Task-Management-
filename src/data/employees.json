@@ -1,0 +1,12 @@
+
+[
+  { "id": 1, "name": "Shyam", "department": "Backend" },
+  { "id": 2, "name": "Soham", "department": "HR" },
+  { "id": 3, "name": "Atharv", "department": "React" },
+  { "id": 4, "name": "Aditya", "department": "Web" },
+  { "id": 5, "name": "Saurabh", "department": "Backend" },
+  { "id": 6, "name": "Vishal", "department": "UI/UX" },
+  { "id": 7, "name": "Vinit", "department": "React" },
+  { "id": 8, "name": "Yuvraj", "department": "Web" },
+  { "id": 9, "name": "Aryan", "department": "UI/UX" }
+]
