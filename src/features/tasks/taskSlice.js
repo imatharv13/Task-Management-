@@ -10,7 +10,7 @@ const taskSlice = createSlice({
   initialState,
   reducers: {
     addTask: (state, action) => {
-      state.push(action.payload);
+      state.unshift(action.payload);
       localStorage.setItem("tasks", JSON.stringify(state)); // savE updated value
     },
   deleteTask: (state, action) => {
